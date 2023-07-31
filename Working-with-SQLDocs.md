@@ -71,3 +71,35 @@ sqldocs build-json-mkdocs
   -s "c:\my-mkdocs-project\dbschema.json" 
   -o "c:\my-mkdocs-project"
 ```
+
+## Description formatting
+
+Descriptions in the database schema JSON file support the following formatting:
+
++ Links to other database objects
+
+  Example:
+  ```
+  This a link to table @table:public.film_actor and this is a link to view @view:public.staff_list.
+  ```
+  
++ Bold HTML tag  
+  
+  Example:
+  ```
+  This is a <b>bold text string</b>.
+  ```
+
++ Italic HTML tag  
+  
+  Example:
+  ```
+  This is an <i>italic text string</i>.
+  ```
+
++ Code HTML tag  
+  
+  Example:
+  ```
+  This is some SQL code: <code>SELECT * FROM table</code>.
+  ```
