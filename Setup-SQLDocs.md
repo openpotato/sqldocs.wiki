@@ -2,7 +2,7 @@
 
 The following dependencies are necessary for the use of SQLDocs:
 
-+ [.NET 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
++ [.NET 9 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
 Download and run the SQLDocs Windows Installer:
 
